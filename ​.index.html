@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CYBER WORLD</title>
+
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+ margin:0;background:#07111f;color:white;
+ font-family:Tahoma,Arial,sans-serif;line-height:1.9
+}
+header{
+ padding:20px;text-align:center;background:#0c1d31;
+ border-bottom:1px solid #00d9ff
+}
+.logo{color:#00d9ff;font-size:25px;font-weight:bold;letter-spacing:2px}
+header p{color:#9db2c8;font-size:13px}
+.container{width:92%;max-width:950px;margin:auto}
+.page{display:none;padding:30px 0 50px;animation:appear .4s}
+.page.active{display:block}
+#home.active{
+ min-height:75vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;text-align:center;
+ padding:40px 10px
+}
+@keyframes appear{
+ from{opacity:0;transform:translateY(12px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.hero-label{
+ color:#00d9ff;border:1px solid #00d9ff;
+ padding:5px 17px;border-radius:30px;font-size:12px
+}
+#home h1{font-size:34px;margin-bottom:5px}
+#home h1 span{color:#00d9ff}
+.hero-description{color:#a8bad0;max-width:550px;margin-bottom:30px}
+.choices{
+ width:100%;display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:18px
+}
+.choice{
+ background:#10243a;border:1px solid #24415d;
+ border-radius:18px;padding:25px 18px;
+ cursor:pointer;color:white;text-align:center;
+ font-family:inherit;width:100%;transition:.3s
+}
+.choice:hover{transform:translateY(-5px);border-color:#00d9ff}
+.choice .emoji{font-size:38px}
+.choice h2{color:#00d9ff;font-size:19px}
+.choice p{color:#a8bad0;font-size:13px}
+.choice .arrow{color:#00d9ff}
+.back{
+ background:#10243a;border:1px solid #00d9ff;
+ color:#00d9ff;padding:9px 18px;border-radius:8px;
+ cursor:pointer;font-family:inherit;margin-bottom:20px
+}
+.section-title{
+ color:#00d9ff;border-right:4px solid #00d9ff;
+ padding-right:12px;margin-top:35px
+}
+.card{
+ background:#102036;border:1px solid #263e59;
+ border-radius:14px;padding:20px;margin:17px 0;
+ transition:.3s
+}
+.card:hover{border-color:#00d9ff}
+.card h3{color:#00d9ff;margin-top:0}
+.card p{color:#c1d0df}
+.green{color:#4de0a1;font-weight:bold}
+.tag{
+ display:inline-block;background:#073c45;color:#55eaff;
+ padding:3px 12px;border-radius:20px;font-size:12px
+}
+.card a{color:#00d9ff;text-decoration:none}
+.card a:hover{text-decoration:underline}
+.note{
+ background:#0d2937;border-right:3px solid #00d9ff;
+ padding:18px;border-radius:10px;color:#c9e7f1;margin:20px 0
+}
+table{
+ width:100%;border-collapse:collapse;margin:20px 0;
+ background:#102036;font-size:14px
+}
+td,th{border:1px solid #263e59;padding:10px;text-align:center}
+th{color:#00d9ff;background:#17324c}
+.copyright-box{
+ text-align:center;padding:30px 20px;background:#10243a;
+ border:1px solid #00d9ff;border-radius:18px;margin:25px 0
+}
+.copyright-box .symbol{font-size:55px;color:#00d9ff}
+.copyright-box h2{color:#00d9ff}
+.copyright-info{
+ background:#071a2b;border-radius:12px;padding:15px;
+ margin-top:20px;text-align:right
+}
+.copyright-info p{
+ border-bottom:1px solid #263e59;
+ padding-bottom:10px;color:#cbd5e1
+}
+.copyright-info strong{color:#00d9ff}
+.salary{
+ font-size:23px;color:#4de0a1;font-weight:bold;
+ direction:rtl
+}
+footer{
+ text-align:center;background:#050b13;
+ border-top:1px solid #00d9ff;padding:25px 10px;
+ color:#9db2c8;font-size:13px
+}
+footer strong{color:#00d9ff}
+@media(max-width:500px){
+ #home h1{font-size:27px}
+ .card{padding:16px}
+ table{font-size:12px}
+ td,th{padding:7px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">CYBER WORLD</div>
+ <p>عالم التقنية والأمن السيبراني والبرمجة</p>
+</header>
+
+<main class="container">
+
+<!-- الرئيسية -->
+<section id="home" class="page active">
+
+ <span class="hero-label">WELCOME TO CYBER WORLD</span>
+
+ <h1>وين تحب <span>تبدأ؟</span></h1>
+
+ <p class="hero-description">
+ مرحباً بك في عالم التقنية!
+ استكشف البرمجة والأمن السيبراني،
+ وتعرف على أهميتهما ومستقبلهما الوظيفي.
+ </p>
+
+ <div class="choices">
+
+  <button class="choice" onclick="showPage('devices')">
+   <div class="emoji">💻</div>
+   <h2>أجهزة وأدوات البرمجة</h2>
+   <p>تعرف على الأجهزة والبرامج المستخدمة في تطوير المواقع.</p>
+   <span class="arrow">ابدأ الاستكشاف ←</span>
+  </button>
+
+  <button class="choice" onclick="showPage('companies')">
+   <div class="emoji">🛡️</div>
+   <h2>الشركات والأمن السيبراني</h2>
+   <p>تعرف على شركات عالمية تستخدم حلول الأمن السيبراني.</p>
+   <span class="arrow">ابدأ الاستكشاف ←</span>
+  </button>
+
+  <button class="choice" onclick="showPage('benefits')">
+   <div class="emoji">💡</div>
+   <h2>فوائد البرمجة والأمن السيبراني</h2>
+   <p>اكتشف كيف تفيد هذه المجالات الأفراد والمجتمعات.</p>
+   <span class="arrow">اكتشف الفوائد ←</span>
+  </button>
+
+  <button class="choice" onclick="showPage('salaries')">
+   <div class="emoji">💰</div>
+   <h2>الرواتب والمستقبل الوظيفي</h2>
+   <p>تعرف على الوظائف والرواتب التقديرية في السعودية.</p>
+   <span class="arrow">اكتشف الرواتب ←</span>
+  </button>
+
+  <button class="choice" onclick="showPage('copyright')">
+   <div class="emoji">©️</div>
+   <h2>حقوق الملكية</h2>
+   <p>معلومات صاحب المشروع والحقوق الفكرية.</p>
+   <span class="arrow">عرض الحقوق ←</span>
+  </button>
+
+ </div>
+</section>
+
+
+<!-- الأجهزة والبرمجة -->
+<section id="devices" class="page">
+
+ <button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+ <h1 class="section-title">أجهزة وأدوات البرمجة</h1>
+
+ <p>
+ لإنشاء موقع إلكتروني باستخدام HTML تحتاج إلى جهاز
+ ومحرر أكواد مناسب. ولا يشترط امتلاك جهاز بمواصفات مرتفعة.
+ </p>
+
+ <div class="card">
+  <h3>📱 1. هواتف Android</h3>
+  <p>يمكن إنشاء صفحات HTML وتعديلها باستخدام تطبيق Acode على الأجهزة المتوافقة.</p>
+  <p>البرنامج: <span class="green">Acode</span></p>
+  <span class="tag">Android</span>
+ </div>
+
+ <div class="card">
+  <h3>📱 2. هواتف iPhone</h3>
+  <p>يمكن استخدام محررات أكواد متوافقة مع نظام iOS لإنشاء وتعديل صفحات المواقع.</p>
+  <p>البرنامج: محرر متوافق مع iOS.</p>
+  <span class="tag">iPhone</span>
+ </div>
+
+ <div class="card">
+  <h3>📲 3. أجهزة Android Tablet</h3>
+  <p>تستطيع الأجهزة اللوحية تشغيل محررات الأكواد مثل Acode إذا كان الجهاز يدعمها.</p>
+  <p>البرنامج: <span class="green">Acode</span></p>
+  <span class="tag">Android Tablet</span>
+ </div>
+
+ <div class="card">
+  <h3>📲 4. أجهزة iPad</h3>
+  <p>يمكن تطوير المواقع من خلال محررات متوافقة مع نظام iPadOS.</p>
+  <p>البرنامج: محرر متوافق مع iPadOS.</p>
+  <span class="tag">iPad</span>
+ </div>
+
+ <div class="card">
+  <h3>💻 5. أجهزة Laptop</h3>
+  <p>تستخدم أجهزة اللابتوب في كتابة الأكواد وتجربة المواقع وتطويرها.</p>
+  <p>البرنامج: <span class="green">Visual Studio Code</span></p>
+  <span class="tag">Laptop</span>
+ </div>
+
+ <div class="card">
+  <h3>🖥️ 6. أجهزة Desktop PC</h3>
+  <p>تستخدم أجهزة الكمبيوتر المكتبية في البرمجة وتطوير المواقع والتطبيقات.</p>
+  <p>البرنامج: <span class="green">Visual Studio Code</span></p>
+  <span class="tag">Desktop PC</span>
+ </div>
+
+ <h2 class="section-title">ملخص الأجهزة</h2>
+
+ <table>
+  <tr><th>الجهاز</th><th>الأداة</th></tr>
+  <tr><td>Android</td><td>Acode</td></tr>
+  <tr><td>iPhone</td><td>محرر متوافق مع iOS</td></tr>
+  <tr><td>Android Tablet</td><td>Acode</td></tr>
+  <tr><td>iPad</td><td>محرر متوافق مع iPadOS</td></tr>
+  <tr><td>Laptop</td><td>Visual Studio Code</td></tr>
+  <tr><td>Desktop PC</td><td>Visual Studio Code</td></tr>
+ </table>
+
+ <div class="note">
+  يمكنك البدء في تعلم البرمجة من هاتفك أو جهازك اللوحي أو الكمبيوتر.
+  الأهم هو التعلم والتدرب المستمر.
+ </div>
+
+</section>
+
+
+<!-- الشركات والأمن السيبراني -->
+<section id="companies" class="page">
+
+ <button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+ <h1 class="section-title">الشركات والأمن السيبراني</h1>
+
+ <p>
+ تعتمد الشركات العالمية على حلول الأمن السيبراني لحماية
+ بياناتها وأنظمتها من الهجمات والتهديدات الإلكترونية.
+ </p>
+
+ <div class="note">
+  <strong>ما هي CrowdStrike؟</strong><br>
+  شركة متخصصة في الأمن السيبراني، وتقدم منصة Falcon
+  لحماية الأجهزة والأنظمة واكتشاف التهديدات الرقمية.
+ </div>
+
+ <div class="card">
+  <h3>01 - Intel</h3>
+  <p>المجال: صناعة المعالجات والرقائق الإلكترونية.</p>
+  <p>ترد Intel ضمن قصص عملاء CrowdStrike المتعلقة بحلول الأمن السيبراني.</p>
+  <p>الشركة الأمنية: <span class="green">CrowdStrike</span></p>
+  <span class="tag">Technology</span>
+ </div>
+
+ <div class="card">
+  <h3>02 - Salesforce</h3>
+  <p>المجال: البرمجيات وإدارة علاقات العملاء.</p>
+  <p>توجد تكاملات وشراكات تقنية وأمنية بين شركات التقنية لتعزيز حماية المعلومات.</p>
+  <p>الشركة الأمنية: <span class="green">CrowdStrike</span></p>
+  <span class="tag">Software</span>
+ </div>
+
+ <div class="card">
+  <h3>03 - Adobe</h3>
+  <p>المجال: التصميم وتحرير الصور والفيديو.</p>
+  <p>ترد Adobe ضمن قصص عملاء CrowdStrike في سياق حلول حماية الأنظمة والبيانات.</p>
+  <p>الشركة الأمنية: <span class="green">CrowdStrike</span></p>
+  <span class="tag">Digital Media</span>
+ </div>
+
+ <div class="card">
+  <h3>04 - Deutsche Telekom</h3>
+  <p>المجال: الاتصالات وخدمات الإنترنت.</p>
+  <p>تتناول علاقات الشركة مع حلول الأمن السيبراني حماية الأنظمة والبنية الرقمية.</p>
+  <p>الشركة الأمنية: <span class="green">CrowdStrike</span></p>
+  <span class="tag">Telecommunications</span>
+ </div>
+
+ <div class="card">
+  <h3>05 - Mars</h3>
+  <p>المجال: الأغذية والمنتجات الاستهلاكية.</p>
+  <p>ترد Mars ضمن قصص عملاء CrowdStrike المتعلقة باستخدام حلول الأمن السيبراني.</p>
+  <p>الشركة الأمنية: <span class="green">CrowdStrike</span></p>
+  <span class="tag">Food & Consumer Products</span>
+ </div>
+
+ <h2 class="section-title">المصادر الرسمية</h2>
+
+ <div class="card">
+  <p>
+   قصص عملاء CrowdStrike:
+   <br>
+   <a href="https://www.crowdstrike.com/en-us/resources/customer-stories/" target="_blank">زيارة الموقع الرسمي</a>
+  </p>
+  <p>
+   موقع CrowdStrike:
+   <br>
+   <a href="https://www.crowdstrike.com/" target="_blank">زيارة الموقع الرسمي</a>
+  </p>
+ </div>
+
+</section>
+
+
+<!-- فوائد البرمجة والأمن السيبراني -->
+<section id="benefits" class="page">
+
+ <button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+ <h1 class="section-title">فوائد البرمجة والأمن السيبراني</h1>
+
+ <div class="note">
+  البرمجة والأمن السيبراني من أهم مجالات التقنية الحديثة.
+  البرمجة تساعدنا على بناء الحلول الرقمية،
+  والأمن السيبراني يساعدنا على حمايتها.
+ </div>
+
+ <h2 class="section-title">💻 أولاً: فوائد البرمجة</h2>
+
+ <div class="card">
+  <h3>1. إنشاء المواقع الإلكترونية</h3>
+  <p>
+   تساعد البرمجة على إنشاء المواقع التي نستخدمها يومياً،
+   مثل المواقع التعليمية والمتاجر الإلكترونية والمواقع الحكومية.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>2. تطوير التطبيقات</h3>
+  <p>
+   من خلال البرمجة يمكن إنشاء تطبيقات الهواتف
+   التي تساعد الناس في التواصل والتعلم والعمل.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>3. توفير الوقت والجهد</h3>
+  <p>
+   يمكن للبرامج تنفيذ المهام المتكررة بسرعة،
+   مما يساعد الأفراد والشركات على إنجاز أعمالهم بكفاءة.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>4. حل المشكلات</h3>
+  <p>
+   تعلم البرمجة ينمي التفكير المنطقي والقدرة على
+   تحليل المشكلات وتقسيمها إلى خطوات وحلول.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>5. الابتكار وصناعة التقنية</h3>
+  <p>
+   تساعد البرمجة على تطوير الألعاب والأنظمة
+   والذكاء الاصطناعي والتقنيات الحديثة.
+  </p>
+ </div>
+
+ <h2 class="section-title">🛡️ ثانياً: فوائد الأمن السيبراني</h2>
+
+ <div class="card">
+  <h3>1. حماية المعلومات</h3>
+  <p>
+   يساعد الأمن السيبراني على حماية البيانات الشخصية
+   والملفات والمعلومات المهمة من الوصول غير المصرح به.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>2. حماية المؤسسات</h3>
+  <p>
+   يساعد الشركات والمدارس والمستشفيات والجهات الحكومية
+   على حماية أنظمتها وبياناتها.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>3. اكتشاف التهديدات</h3>
+  <p>
+   تساعد أدوات الأمن السيبراني على اكتشاف الأنشطة المشبوهة
+   والتنبيه إلى المخاطر الرقمية.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>4. تعزيز الثقة الرقمية</h3>
+  <p>
+   عندما تكون الخدمات الإلكترونية محمية،
+   يشعر المستخدمون بثقة أكبر عند استخدامها.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>5. استمرارية الأعمال</h3>
+  <p>
+   تساعد الحماية الرقمية على تقليل آثار الحوادث التقنية
+   والمحافظة على استمرار الخدمات.
+  </p>
+ </div>
+
+ <h2 class="section-title">🤝 كيف يكمل المجالان بعضهما؟</h2>
+
+ <div class="card">
+  <p>
+   المبرمج ينشئ الموقع أو التطبيق،
+   وخبير الأمن السيبراني يعمل على تقييم حمايته
+   واكتشاف نقاط الضعف ومساعدة المطورين على معالجتها.
+  </p>
+  <p class="green">
+   البرمجة تبني العالم الرقمي، والأمن السيبراني يحميه.
+  </p>
+ </div>
+
+ <div class="note">
+  الخلاصة: المجالان مهمان في حياتنا اليومية،
+  فمعظم الخدمات التي نستخدمها تعتمد على البرمجة،
+  وتحتاج إلى الأمن السيبراني لحمايتها.
+ </div>
+
+</section>
+
+
+<!-- الرواتب والمستقبل الوظيفي -->
+<section id="salaries" class="page">
+
+ <button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+ <h1 class="section-title">الرواتب والمستقبل الوظيفي</h1>
+
+ <div class="note">
+  💰 تختلف الرواتب حسب سنوات الخبرة والمؤهلات والشهادات
+  والمدينة وحجم الشركة. الأرقام التالية مؤشرات استرشادية
+  من أدلة رواتب منشورة في السعودية، وليست ضماناً للراتب.
+ </div>
+
+ <h2 class="section-title">💻 وظائف البرمجة</h2>
+
+ <div class="card">
+  <h3>1. مطور برمجيات</h3>
+  <p>
+   يعمل على تصميم وبناء البرامج والتطبيقات
+   وصيانتها وتطويرها.
+  </p>
+  <p>متوسط شهري استرشادي:</p>
+  <div class="salary">13,776 – 23,079 ريال</div>
+  <span class="tag">Software Developer</span>
+ </div>
+
+ <div class="card">
+  <h3>2. مطور مواقع وتطبيقات</h3>
+  <p>
+   ينشئ المواقع الإلكترونية وتطبيقات الهواتف
+   ويعمل على تحسين أدائها وتجربة المستخدم.
+  </p>
+  <p>الراتب يختلف حسب التخصص والخبرة ومكان العمل.</p>
+  <span class="tag">Web & App Developer</span>
+ </div>
+
+ <h2 class="section-title">🛡️ وظائف الأمن السيبراني</h2>
+
+ <div class="card">
+  <h3>1. محلل أمن سيبراني</h3>
+  <p>
+   يراقب الأنظمة ويحلل التنبيهات الأمنية
+   ويساعد على اكتشاف التهديدات الرقمية.
+  </p>
+  <p>متوسط شهري استرشادي:</p>
+  <div class="salary">13,254 – 20,010 ريال</div>
+  <span class="tag">Cybersecurity Analyst</span>
+ </div>
+
+ <div class="card">
+  <h3>2. أخصائي أمن سيبراني</h3>
+  <p>
+   يعمل على حماية الأنظمة والشبكات
+   وتطبيق السياسات الأمنية ومتابعة المخاطر.
+  </p>
+  <p>قد يختلف الراتب كثيراً حسب الخبرة والمسؤوليات.</p>
+  <span class="tag">Cybersecurity Specialist</span>
+ </div>
+
+ <div class="card">
+  <h3>3. مدير الأمن السيبراني</h3>
+  <p>
+   يشرف على فرق الأمن السيبراني،
+   ويضع الخطط والسياسات لحماية المؤسسة.
+  </p>
+  <p>عادةً يحتاج هذا المنصب إلى خبرة طويلة ومهارات قيادية.</p>
+  <span class="tag">Cybersecurity Manager</span>
+ </div>
+
+ <h2 class="section-title">جدول مقارنة الرواتب</h2>
+
+ <table>
+  <tr>
+   <th>الوظيفة</th>
+   <th>الراتب الشهري الاسترشادي</th>
+  </tr>
+  <tr>
+   <td>مطور برمجيات</td>
+   <td>13,776 – 23,079 ريال</td>
+  </tr>
+  <tr>
+   <td>محلل أمن سيبراني</td>
+   <td>13,254 – 20,010 ريال</td>
+  </tr>
+ </table>
+
+ <div class="note">
+  تنبيه مهم: هذه الأرقام مأخوذة من مؤشرات لموظفين
+  لديهم خبرة عملية، وليست رواتب المبتدئين أو الطلاب.
+  قد تكون رواتب حديثي التخرج أقل، وقد تكون رواتب
+  أصحاب الخبرة المتقدمة أعلى.
+ </div>
+
+ <h2 class="section-title">🚀 ما مستقبل المجالين؟</h2>
+
+ <div class="card">
+  <h3>مستقبل البرمجة</h3>
+  <p>
+   تستمر الحاجة إلى تطوير المواقع والتطبيقات
+   والأنظمة والبرمجيات مع توسع الخدمات الرقمية
+   والذكاء الاصطناعي.
+  </p>
+ </div>
+
+ <div class="card">
+  <h3>مستقبل الأمن السيبراني</h3>
+  <p>
+   تزداد أهمية حماية البيانات والشبكات
+   مع زيادة الاعتماد على الإنترنت والخدمات الرقمية،
+   مما يجعل الأمن السيبراني مجالاً مهماً للمؤسسات.
+  </p>
+ </div>
+
+ <h2 class="section-title">مصادر الرواتب</h2>
+
+ <div class="card">
+  <p>
+   دليل الرواتب السعودي 2026 - The Professionals:
+   <br>
+   <a href="https://theprofessionals.sa/" target="_blank">زيارة الموقع</a>
+  </p>
+  <p>
+   دليل الرواتب السعودي - ZenHR:
+   <br>
+   <a href="https://www.zenhr.com/en/salary-guide-ksa" target="_blank">زيارة دليل الرواتب</a>
+  </p>
+ </div>
+
+</section>
+
+
+<!-- حقوق الملكية -->
+<section id="copyright" class="page">
+
+ <button class="back" onclick="showPage('home')">← الرئيسية</button>
+
+ <div class="copyright-box">
+
+  <div class="symbol">©</div>
+  <h2>حقوق الملكية والنشر</h2>
+
+  <p>
+   هذا المشروع من إعداد الطالب،
+   ويهدف إلى التعريف بمجال البرمجة
+   والأمن السيبراني وأهميتهما.
+  </p>
+
+  <div class="copyright-info">
+
+   <p><strong>اسم صاحب المشروع:</strong> محمد فؤاد سالم الحميدي</p>
+   <p><strong>المدرسة:</strong> متوسطة عبدالرحمن الداخل</p>
+   <p><strong>الصف الدراسي:</strong> صف اول متوسط (ب)</p>
+   <p><strong>المعلم المشرف:</strong> استاذ ابراهيم الحويطي</p>
+   <p><strong>اسم المشروع:</strong> Cyber World</p>
+   <p><strong>سنة الإعداد:</strong> 2026</p>
+
+  </div>
+
+  <div class="note">
+   جميع الحقوق محفوظة لصاحب المشروع.
+   يرجى ذكر المصادر عند نقل المعلومات،
+   مع احترام حقوق أصحاب المحتوى الأصلي.
+  </div>
+
+ </div>
+
+</section>
+
+</main>
+
+<footer>
+ <div class="logo">CYBER WORLD</div>
+ <p>عالم التقنية والأمن السيبراني</p>
+ <p>جميع الحقوق محفوظة © 2026</p>
+</footer>
+
+<script>
+function showPage(pageId){
+
+ const pages=document.querySelectorAll('.page');
+
+ pages.forEach(function(page){
+  page.classList.remove('active');
+ });
+
+ document.getElementById(pageId).classList.add('active');
+
+ window.scrollTo({
+  top:0,
+  behavior:'smooth'
+ });
+}
+</script>
+
+</body>
+</html>
